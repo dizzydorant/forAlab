@@ -1,0 +1,68 @@
+#widget1 .w1-grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 24px;
+}
+
+#widget1 .w1-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+#widget1 .w1-value {
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+#widget1 .w1-item:hover .w1-value,
+#widget1 .w1-item--active .w1-value {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+#widget1 .w1-track {
+  width: 100%;
+  height: 290px;
+  background-color: var(--accent-lighter);
+  border-radius: 2px;
+  display: flex;
+  align-items: flex-end;
+  transition: background-color 0.2s ease;
+}
+
+#widget1 .w1-item:hover .w1-track,
+#widget1 .w1-item--active .w1-track {
+  background-color: var(--accent-light);
+}
+
+#widget1 .w1-fill {
+  width: 100%;
+  background-color: var(--accent-light);
+  transition:
+    height 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease;
+}
+
+#widget1 .w1-item:hover .w1-fill,
+#widget1 .w1-item--active .w1-fill {
+  background-color: var(--accent-primary);
+}
+
+#widget1 .w1-label {
+  margin-top: 14px;
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

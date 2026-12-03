@@ -1,0 +1,29 @@
+#widget3 .w3-chart {
+  width: 100%;
+  height: 360px;
+}
+
+#widget3 .w3-legend {
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  cursor: pointer;
+  user-select: none;
+  transition: opacity 0.2s ease;
+}
+
+#widget3 .w3-legend--hidden {
+  opacity: 0.4;
+}
+
+#widget3 .w3-legend-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--accent-primary);
+  flex-shrink: 0;
+}
